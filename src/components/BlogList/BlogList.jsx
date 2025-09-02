@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import usePostsList from "../../hooks/usePostsList";
 import "./BlogList.scss";
 
-const DEFAULT_IMG = "/img/articles/default.png"; // из public
+const DEFAULT_IMG = "/images/articles/default.png"; // из public
 
 export default function BlogList() {
   const { items, status, ready, errorMessage } = usePostsList();

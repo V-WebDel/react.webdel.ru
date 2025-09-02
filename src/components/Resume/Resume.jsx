@@ -37,8 +37,8 @@ export default function Resume() {
                 <div className="resume__block">
                   <div className="resume__foto">
                     <img
-                      src="/img/resume/1.jpg"
-                      srcSet="/webp/resume/1.webp"
+                      src="/images/resume/1.jpg"
+                      srcSet="/images/webp/resume/1.webp"
                       alt="Моё фото"
                       title="WordPress-разработчик"
                       loading="lazy"

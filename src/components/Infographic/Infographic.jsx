@@ -71,7 +71,7 @@ export default function Infographic() {
             items.map((it, i) => (
               <li key={it?.svg || i} className="infographic__item">
                 <div className="infographic__icon" aria-hidden="true">
-                  <svg><use href={`/sprite.svg#${it?.svg}`} /></svg>
+                  <svg><use href={`/images/sprite.svg#${it?.svg}`} /></svg>
                 </div>
                 <div className="infographic__content">
                   {it?.subtitle && <AdvSubTitle html={it.subtitle} />}

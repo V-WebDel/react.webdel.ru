@@ -69,7 +69,7 @@ export default function Footer() {
                           rel="noopener noreferrer"
                         >
                           <svg aria-hidden="true">
-                            <use href={`/sprite.svg#${icon}`} />
+                            <use href={`/images/sprite.svg#${icon}`} />
                           </svg>
                         </a>
                       </li>

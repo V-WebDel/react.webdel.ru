@@ -13,7 +13,7 @@ export default function Contacts() {
               <li className="contacts__item contacts__item--phone">
                 <span>
                   <svg className="contacts__svg" aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#smartphone"></use>
+                    <use xlinkHref="/images/sprite.svg#smartphone"></use>
                   </svg>
                 </span>
                 <a className="contacts__link" href="tel:+79500122485">+7 (950) 012-24-85</a>
@@ -21,7 +21,7 @@ export default function Contacts() {
               <li className="contacts__item contacts__item--phone">
                 <span>
                   <svg className="contacts__svg" aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#smartphone"></use>
+                    <use xlinkHref="/images/sprite.svg#smartphone"></use>
                   </svg>
                 </span>
                 <a className="contacts__link" href="tel:+77053080384">+7 (705) 308-03-84</a>
@@ -29,7 +29,7 @@ export default function Contacts() {
               <li className="contacts__item">
                 <span>
                   <svg className="contacts__svg" aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#email"></use>
+                    <use xlinkHref="/images/sprite.svg#email"></use>
                   </svg>
                 </span>
                 <a className="contacts__link" href="mailto:viktor.webdel@gmail.com">viktor.webdel@gmail.com</a>
@@ -37,7 +37,7 @@ export default function Contacts() {
               <li className="contacts__item">
                 <span>
                   <svg className="contacts__svg" aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#telegramm"></use>
+                    <use xlinkHref="/images/sprite.svg#telegramm"></use>
                   </svg>
                 </span>
                 <a className="contacts__link" href="https://t.me/viktorkryzhnyi">@viktorkryzhnyi</a>

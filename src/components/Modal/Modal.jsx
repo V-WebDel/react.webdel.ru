@@ -110,7 +110,7 @@ export default function Modal({ open, onClose, id }) {
                 onClick={onClose}
                 aria-label="Закрыть"
               >
-                <svg aria-hidden="true"><use href="/sprite.svg#close" /></svg>
+                <svg aria-hidden="true"><use href="/images/sprite.svg#close" /></svg>
               </button>
 
               {status === "error" && (

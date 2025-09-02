@@ -60,7 +60,7 @@ export default function ButtonUp({ threshold = 1000, className = "" }) {
       onClick={handleClick}
     >
       <svg aria-hidden="true" className="btn-up__icon">
-        <use xlinkHref="/sprite.svg#up-arrow"></use>
+        <use xlinkHref="/images/sprite.svg#up-arrow"></use>
       </svg>
     </button>
   );

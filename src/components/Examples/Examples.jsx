@@ -12,8 +12,8 @@ import Modal from "../Modal/Modal";
 import "./Examples.scss";
 
 // === пути к изображениям ===
-const IMG_DIR  = "/img/portfolio";
-const WEBP_DIR = "/webp/portfolio";
+const IMG_DIR  = "/images/portfolio";
+const WEBP_DIR = "/images/webp/portfolio";
 const SUFFIX   = ""; // "_screen"
 
 export default function Examples() {
@@ -75,12 +75,12 @@ export default function Examples() {
               <div className="examples__pagination">
                 <div className="swiper-button-prev examples__prev">
                   <svg aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#arrow"></use>
+                    <use xlinkHref="/images/sprite.svg#arrow"></use>
                   </svg>
                 </div>
                 <div className="swiper-button-next examples__next">
                   <svg aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#arrow"></use>
+                    <use xlinkHref="/images/sprite.svg#arrow"></use>
                   </svg>
                 </div>
               </div>

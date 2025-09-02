@@ -11,8 +11,8 @@ const SUFFIX   = "";
 
 function picturePaths(base) {
   return {
-    webp: `${WEBP_DIR}/${base}${SUFFIX}.webp`,
-    jpg:  `${IMG_DIR}/${base}${SUFFIX}.jpg`,
+    webp: `/images${WEBP_DIR}/${base}${SUFFIX}.webp`,
+    jpg:  `/images${IMG_DIR}/${base}${SUFFIX}.jpg`,
   };
 }
 

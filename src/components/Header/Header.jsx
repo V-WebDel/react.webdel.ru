@@ -129,7 +129,7 @@ export default function Header() {
               <li className="menu__item">
                 <Link to="/rezume" className="menu__link">
                   <svg className="menu__svg menu__svg--business" aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#business"></use>
+                    <use xlinkHref="/images/sprite.svg#business"></use>
                   </svg>
                   <span className="menu__name">Резюме</span>
                 </Link>
@@ -138,7 +138,7 @@ export default function Header() {
               <li className="menu__item">
                 <Link to="/portfolio" className="menu__link">
                   <svg className="menu__svg menu__svg--briefcas" aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#briefcas"></use>
+                    <use xlinkHref="/images/sprite.svg#briefcas"></use>
                   </svg>
                   <span className="menu__name">Портфолио</span>
                 </Link>
@@ -147,7 +147,7 @@ export default function Header() {
               <li className="menu__item">
                 <Link to="/blog" className="menu__link">
                   <svg className="menu__svg menu__svg--contacts" aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#writing-list"></use>
+                    <use xlinkHref="/images/sprite.svg#writing-list"></use>
                   </svg>
                   <span className="menu__name">Блог</span>
                 </Link>
@@ -156,7 +156,7 @@ export default function Header() {
               <li className="menu__item">
                 <Link to="/contact" className="menu__link">
                   <svg className="menu__svg menu__svg--contacts" aria-hidden="true">
-                    <use xlinkHref="/sprite.svg#contact"></use>
+                    <use xlinkHref="/images/sprite.svg#contact"></use>
                   </svg>
                   <span className="menu__name">Контакты</span>
                 </Link>

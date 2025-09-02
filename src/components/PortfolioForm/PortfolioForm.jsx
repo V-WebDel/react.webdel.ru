@@ -110,7 +110,7 @@ export default function PortfolioForm({ filter, onFilter, sort, onSort, open, on
             onChange={() => onSort("ASC")}
           />
           <span className="radio__new">
-            <svg aria-hidden="true"><use href="/sprite.svg#sort" /></svg>
+            <svg aria-hidden="true"><use href="/images/sprite.svg#sort" /></svg>
           </span>
           <label className="radio__label" htmlFor="sort_new">Сначала новые</label>
         </div>
@@ -126,7 +126,7 @@ export default function PortfolioForm({ filter, onFilter, sort, onSort, open, on
             onChange={() => onSort("DESC")}
           />
           <span className="radio__new radio__new--reverse">
-            <svg aria-hidden="true"><use href="/sprite.svg#sort" /></svg>
+            <svg aria-hidden="true"><use href="/images/sprite.svg#sort" /></svg>
           </span>
           <label className="radio__label" htmlFor="sort_old">Сначала старые</label>
         </div>
