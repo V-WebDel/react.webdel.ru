@@ -9,15 +9,40 @@ function Html({ html, as = "div", className = "" }) {
 }
 
 // Форматируем "YYYYMMDD" → "Май 2019"
-const MONTHS_RU = ["Январь","Февраль","Март","Апрель","Май","Июнь","Июль","Август","Сентябрь","Октябрь","Ноябрь","Декабрь"];
+const MONTHS_RU = [
+  "Январь","Февраль","Март","Апрель","Май","Июнь","Июль","Август","Сентябрь","Октябрь","Ноябрь","Декабрь"
+];
+
 function formatMonthYear(v) {
   if (!v) return null;
-  const s = String(v).replace(/[^0-9]/g, "");
-  if (s.length < 6) return null;
-  const y = Number(s.slice(0, 4));
-  const m = Number(s.slice(4, 6)) - 1;
-  if (!y || m < 0 || m > 11) return null;
-  return `${MONTHS_RU[m]} ${y}`;
+
+  const str = String(v).trim();
+
+  let y, m;
+
+  // 1) YYYYMMDD или YYYYMM
+  if (/^\d{6,8}$/.test(str)) {
+    y = Number(str.slice(0, 4));
+    m = Number(str.slice(4, 6));
+  }
+  // 2) MM/DD/YYYY
+  else if (/^\d{1,2}\/\d{1,2}\/\d{4}$/.test(str)) {
+    const [mm, , yyyy] = str.split("/");
+    y = Number(yyyy);
+    m = Number(mm);
+  }
+  // 3) YYYY-MM-DD или YYYY-MM
+  else if (/^\d{4}-\d{1,2}(-\d{1,2})?$/.test(str)) {
+    const [yyyy, mm] = str.split("-");
+    y = Number(yyyy);
+    m = Number(mm);
+  } else {
+    return null;
+  }
+
+  if (!y || !m || m < 1 || m > 12) return null;
+
+  return `${MONTHS_RU[m - 1]} ${y}`;
 }
 const prettyDomain = (url = "") => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
 
@@ -39,8 +64,13 @@ export default function Experience() {
           <div className="experience__wrap">
             {items.map((it, i) => {
               const start = formatMonthYear(it.start);
-              const finish = it.finish ? formatMonthYear(it.finish) : "По настоящее время";
+
+              const finishFormatted = formatMonthYear(it.finish);
+              const finish = finishFormatted ?? "По настоящее время";
               const links = Array.isArray(it.projects) ? it.projects : [];
+              
+              console.log("experience item:", it);
+              console.log("start raw:", it.start, "finish raw:", it.finish);
 
               return (
                 <div className="experience__row" key={it.company || it.post || i}>
@@ -49,8 +79,9 @@ export default function Experience() {
                     {it.post && <div className="experience__post">{it.post}</div>}
                     {(start || finish) && (
                       <div className="experience__time">
-                        {start && <span className="text-nowrap">{start} — </span>}
-                        <span className="text-nowrap">{finish || ""}</span>
+                        {start && <span className="text-nowrap">{start}</span>}
+                        {start && finish && <span className="text-nowrap"> — </span>}
+                        {finish && <span className="text-nowrap">{finish}</span>}
                       </div>
                     )}
                   </div>
